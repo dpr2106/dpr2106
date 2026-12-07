@@ -1,0 +1,62 @@
+<div align="center">
+
+<img src="./assets/hero-banner.svg" alt="Prashanth — dpr2106 Cyber Terminal Hero" width="100%" />
+
+<br />
+
+[![TinyTrain](https://img.shields.io/badge/Featured-TinyTrain-0891b2?style=for-the-badge&logo=python&logoColor=white&labelColor=0b1220)](https://github.com/dpr2106/TinyTrain)
+[![LeetCode](https://img.shields.io/badge/LeetCode-100%2B%20C%2FC%2B%2B-10b981?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0b1220)](https://github.com/dpr2106/LeetCode)
+![Profile Views](https://komarev.com/ghpvc/?username=dpr2106&style=for-the-badge&color=0891b2&labelColor=0b1220&label=PROFILE+VIEWS)
+
+<br />
+
+<img src="./assets/terminal-about.svg" alt="dpr2106 profile.json terminal" width="100%" />
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### `>_` Featured Builds
+
+| Project | Focus | Stack | Status |
+| :--- | :--- | :--- | :--- |
+| [**TinyTrain**](https://github.com/dpr2106/TinyTrain) | Offline, CPU-only classical ML desktop app with streaming Parquet cache, CV/tuning, SHA-256 bundles & drift checks | `Python` `Electron` `React` `TypeScript` `scikit-learn` `SQLite` | **Active** |
+| [**ai-reliability-lab**](https://github.com/dpr2106/ai-reliability-lab) | Engineering and evaluation platform for document-based AI systems | `Python` | **Public** |
+| **LabelProof** | Evidence-first Legal Metrology compliance inspector app with guided capture, OCR & deterministic rules | `Kotlin` `Android` `Jetpack Compose` `CameraX` | **Private Team Build** |
+| [**Mule-Account-Detector**](https://github.com/dpr2106/Mule-Account-Detector) | AI-powered financial fraud detection system tracking money laundering syndicates | `TypeScript` | **Public** |
+| [**CerberusPay**](https://github.com/dpr2106/CerberusPay) | Decentralized, multi-signature payment protocol | `JavaScript` | **Public** |
+| [**DevDex**](https://github.com/dpr2106/DevDex) | AI-powered GitHub developer intelligence platform | `TypeScript` | **Public** |
+| [**KrishiVoice**](https://github.com/dpr2106/KrishiVoice) | Voice-first rural farm equipment rental platform built around natural speech & TTS receipts | `JavaScript` `SQLite` `Voice UI` | **Public** |
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### `>_` Core Stack
+
+<div align="center">
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,kotlin,cpp,c,java,react,electron,vite,sqlite,git,vscode&theme=dark" alt="Tech Stack: Python, TypeScript, JavaScript, Kotlin, C++, C, Java, React, Electron, Vite, SQLite, Git, VS Code" />
+</a>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### `>_` Coding Activity & DSA
+
+- **DSA Practice:** Maintaining [**`dpr2106/LeetCode`**](https://github.com/dpr2106/LeetCode) with **100+ C / C++ solutions** and competing in algorithmic challenges.
+- **Live Contribution Grid:** Updated daily via GitHub Actions ([`snake.yml`](.github/workflows/snake.yml)).
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dpr2106/dpr2106/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dpr2106/dpr2106/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/dpr2106/dpr2106/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/footer-wave.svg" alt="dpr2106 footer wave" width="100%" />
+</div>

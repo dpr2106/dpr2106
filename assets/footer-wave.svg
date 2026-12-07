@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110" width="100%" role="img" aria-label="Footer wave">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0891b2" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="110" rx="12" fill="#060911"/>
+  <path fill="url(#waveGrad2)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="
+        M0,58 Q225,20 450,58 T900,58 L900,110 L0,110 Z;
+        M0,52 Q225,84 450,52 T900,52 L900,110 L0,110 Z;
+        M0,58 Q225,20 450,58 T900,58 L900,110 L0,110 Z
+      "/>
+  </path>
+  <path fill="url(#waveGrad1)">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="
+        M0,70 Q225,92 450,70 T900,70 L900,110 L0,110 Z;
+        M0,66 Q225,38 450,66 T900,66 L900,110 L0,110 Z;
+        M0,70 Q225,92 450,70 T900,70 L900,110 L0,110 Z
+      "/>
+  </path>
+  <text x="450" y="92" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" fill="#94a3b8">
+    dpr2106 · built with precision · zero fluff
+  </text>
+</svg>

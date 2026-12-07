@@ -1,17 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="100%" role="img" aria-label="Prashanth — dpr2106 Cyber Editorial Hero">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="100%" role="img" aria-label="Prashanth — @dpr2106 Hero">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#05080f"/>
-      <stop offset="55%" stop-color="#0a111f"/>
+      <stop offset="60%" stop-color="#0a111f"/>
       <stop offset="100%" stop-color="#07181c"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#22d3ee"/>
       <stop offset="55%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#34d399"/>
-    </linearGradient>
-    <linearGradient id="limeGlow" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#bef264"/>
       <stop offset="100%" stop-color="#34d399"/>
     </linearGradient>
     <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="0">
@@ -20,22 +16,17 @@
       <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
     </linearGradient>
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.65" stroke-opacity="0.5"/>
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.45"/>
     </pattern>
     <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3.4" result="blur"/>
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
     <clipPath id="frameClip">
-      <rect x="6" y="6" width="888" height="288" rx="14"/>
-    </clipPath>
-    <clipPath id="headlineReveal">
-      <rect x="40" y="64" height="72" width="0">
-        <animate attributeName="width" from="0" to="520" dur="0.9s" begin="0.1s" fill="freeze"/>
-      </rect>
+      <rect x="6" y="6" width="888" height="238" rx="14"/>
     </clipPath>
   </defs>
 
@@ -44,119 +35,85 @@
     .sans { font-family: 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, sans-serif; }
     @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
     @keyframes pulse { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.35; } }
-    @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
     @keyframes dashFlow { from { stroke-dashoffset: 340; } to { stroke-dashoffset: 0; } }
+    @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
     .cursor { animation: blink 1.05s infinite; }
-    .dot-live { animation: pulse 2s ease-in-out infinite; }
-    .fade-a { opacity: 0; animation: fadeUp 0.55s ease-out 0.35s forwards; }
-    .fade-b { opacity: 0; animation: fadeUp 0.55s ease-out 0.6s forwards; }
-    .fade-c { opacity: 0; animation: fadeUp 0.55s ease-out 0.85s forwards; }
-    .rail-dash { stroke-dasharray: 8 6; animation: dashFlow 10s linear infinite; }
+    .dot-live { animation: pulse 2.1s ease-in-out infinite; }
+    .wave-a { stroke-dasharray: 10 7; animation: dashFlow 9s linear infinite; }
+    .wave-b { stroke-dasharray: 240 30; animation: dashFlow 6s linear infinite; }
+    .orb { animation: floatY 4.4s ease-in-out infinite; }
   </style>
 
   <g clip-path="url(#frameClip)">
-    <rect x="6" y="6" width="888" height="288" rx="14" fill="url(#bg)"/>
-    <rect x="6" y="6" width="888" height="288" rx="14" fill="url(#grid)"/>
+    <rect x="6" y="6" width="888" height="238" rx="14" fill="url(#bg)"/>
+    <rect x="6" y="6" width="888" height="238" rx="14" fill="url(#grid)"/>
 
-    <!-- Ambient glow orbs -->
-    <ellipse cx="725" cy="155" rx="230" ry="135" fill="#06b6d4" fill-opacity="0.09"/>
-    <ellipse cx="180" cy="280" rx="260" ry="85" fill="#10b981" fill-opacity="0.07"/>
+    <!-- Ambient glow -->
+    <ellipse cx="730" cy="140" rx="200" ry="115" fill="#06b6d4" fill-opacity="0.09"/>
+    <ellipse cx="180" cy="235" rx="240" ry="70" fill="#10b981" fill-opacity="0.06"/>
 
     <!-- Subtle scan beam -->
-    <rect x="-260" y="6" width="240" height="288" fill="url(#sweepGrad)">
-      <animate attributeName="x" values="-260;960;-260" dur="9s" repeatCount="indefinite"/>
+    <rect x="-240" y="6" width="220" height="238" fill="url(#sweepGrad)">
+      <animate attributeName="x" values="-240;940;-240" dur="9s" repeatCount="indefinite"/>
     </rect>
 
-    <!-- Top terminal window chrome -->
-    <rect x="6" y="6" width="888" height="38" fill="#0f172a" fill-opacity="0.9"/>
+    <!-- Terminal top bar -->
+    <rect x="6" y="6" width="888" height="38" fill="#0f172a" fill-opacity="0.92"/>
     <line x1="6" y1="44" x2="894" y2="44" stroke="#1e293b" stroke-width="1"/>
     <circle cx="28" cy="25" r="5" fill="#ef4444" fill-opacity="0.9"/>
     <circle cx="46" cy="25" r="5" fill="#f59e0b" fill-opacity="0.9"/>
     <circle cx="64" cy="25" r="5" fill="#10b981" fill-opacity="0.9"/>
-    <text x="86" y="29" class="mono" font-size="11.5" fill="#94a3b8">prashanth@dpr2106:~/systems — zsh</text>
+    <text x="86" y="29" class="mono" font-size="11.5" fill="#94a3b8">prashanth@dpr2106:~ — zsh</text>
 
-    <!-- Spacious top-right status pill -->
-    <rect x="688" y="14" width="190" height="22" rx="11" fill="#052e2b" stroke="#34d399" stroke-opacity="0.5"/>
-    <circle cx="705" cy="25" r="3.5" fill="#34d399" class="dot-live"/>
-    <text x="717" y="29" class="mono" font-size="10.5" fill="#a7f3d0">CODECHEF 5★ · BUILDING</text>
+    <!-- Spacious right pill -->
+    <rect x="678" y="14" width="200" height="22" rx="11" fill="#052e2b" stroke="#34d399" stroke-opacity="0.45"/>
+    <circle cx="694" cy="25" r="3.5" fill="#34d399" class="dot-live"/>
+    <text x="706" y="29" class="mono" font-size="10.5" fill="#a7f3d0">CODECHEF 5★ · RATING 2126</text>
 
-    <!-- Left Editorial Hero -->
-    <g clip-path="url(#headlineReveal)">
-      <text x="40" y="122" class="sans" font-size="52" font-weight="800" fill="#f8fafc" letter-spacing="-1.6">
-        PRASHANTH
-      </text>
-    </g>
+    <!-- Left Content strictly within x=40..520 (no collision with right graphic) -->
+    <text x="40" y="82" class="mono" font-size="12.5" fill="#34d399">$ <tspan fill="#94a3b8">whoami</tspan></text>
 
-    <g class="fade-a">
-      <rect x="358" y="88" width="106" height="28" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.55"/>
-      <text x="411" y="107" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" fill="#22d3ee">@dpr2106</text>
-    </g>
-
-    <g class="fade-a">
-      <text x="40" y="156" class="sans" font-size="18.5" font-weight="600" fill="#e2e8f0">
-        ML systems &amp; Android engineer. <tspan fill="url(#limeGlow)">Pipelines that prove their work.</tspan>
-      </text>
-    </g>
-
-    <g class="fade-b">
-      <text x="40" y="186" class="mono" font-size="12" fill="#94a3b8">
-        Offline CPU ML · Kotlin / CameraX · Deterministic Rules · C/C++
-      </text>
-    </g>
-
-    <!-- Concrete proof strip -->
-    <g class="fade-c">
-      <rect x="40" y="208" width="84" height="24" rx="5" fill="#d9f99d" fill-opacity="0.14" stroke="#bef264" stroke-opacity="0.65"/>
-      <text x="82" y="224" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#bef264">VERIFIED</text>
-      <text x="136" y="224" class="mono" font-size="11.5" fill="#cbd5e1">
-        <tspan fill="#f8fafc" font-weight="700">TinyTrain</tspan>: 96 tests · strict mypy · SHA-256 bundles
-      </text>
-    </g>
-
-    <!-- Bottom prompt + tight cursor -->
-    <text x="40" y="268" class="mono" font-size="12" fill="#64748b">
-      <tspan fill="#22d3ee">❯</tspan> shipping <tspan fill="#e2e8f0">TinyTrain</tspan>, <tspan fill="#e2e8f0">ai-reliability-lab</tspan> &amp; <tspan fill="#e2e8f0">LabelProof</tspan>
+    <text x="40" y="130" class="sans" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="-1.2">
+      PRASHANTH
     </text>
-    <rect x="466" y="256" width="7.5" height="14" rx="1.5" fill="#22d3ee" class="cursor"/>
+    <rect x="332" y="99" width="96" height="26" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.55"/>
+    <text x="380" y="116" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#22d3ee">@dpr2106</text>
 
-    <!-- Right-side Animated TinyTrain Pipeline Track -->
-    <g transform="translate(544, 62)">
-      <rect x="0" y="0" width="328" height="208" rx="12" fill="#070d18" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
-      <text x="16" y="24" class="mono" font-size="10.5" fill="#64748b">TINYTRAIN · PIPELINE TELEMETRY</text>
-      <circle cx="308" cy="20" r="3.5" fill="#22d3ee" class="dot-live"/>
+    <text x="40" y="164" class="sans" font-size="16.5" font-weight="600" fill="#e2e8f0">
+      ML Systems &amp; Android Engineer <tspan fill="#64748b">·</tspan> <tspan fill="#6ee7b7">SRM '29</tspan>
+    </text>
 
-      <!-- Outer track guide + animated rail -->
-      <path id="trainTrack" d="M 38 68 L 156 68 C 190 68, 190 120, 156 120 L 92 120 C 58 120, 58 172, 92 172 L 288 172"
-        fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
-      <path d="M 38 68 L 156 68 C 190 68, 190 120, 156 120 L 92 120 C 58 120, 58 172, 92 172 L 288 172"
-        fill="none" stroke="url(#accent)" stroke-width="1.8" stroke-linecap="round" class="rail-dash"/>
+    <text x="40" y="192" class="mono" font-size="12" fill="#94a3b8">
+      Python · C/C++ · Kotlin · TypeScript
+    </text>
 
-      <!-- Station nodes -->
-      <circle cx="38" cy="68" r="7" fill="#0b1220" stroke="#22d3ee" stroke-width="2"/>
-      <text x="38" y="52" text-anchor="middle" class="mono" font-size="10" fill="#cbd5e1">CSV</text>
+    <text x="40" y="224" class="mono" font-size="12" fill="#64748b">
+      <tspan fill="#22d3ee">❯</tspan> offline-first systems, algorithms &amp; mobile
+    </text>
+    <rect x="372" y="212" width="7.5" height="14" rx="1.5" fill="#22d3ee" class="cursor"/>
 
-      <circle cx="156" cy="68" r="7" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
-      <text x="156" y="52" text-anchor="middle" class="mono" font-size="10" fill="#cbd5e1">PARQUET</text>
+    <!-- Right-side clean animated cyber waveform (x=565..872) -->
+    <g>
+      <path id="pulsePath" d="M 565 186 C 615 112, 675 210, 735 128 S 825 152, 868 90"
+        fill="none" stroke="url(#accent)" stroke-width="2.4" filter="url(#glow)" class="wave-b"/>
+      <path d="M 555 122 C 625 162, 685 78, 755 158 S 825 94, 872 174"
+        fill="none" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1.3" class="wave-a"/>
 
-      <circle cx="156" cy="120" r="7" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
-      <text x="234" y="124" text-anchor="middle" class="mono" font-size="10" fill="#94a3b8">CV + TUNE</text>
-
-      <circle cx="92" cy="172" r="7" fill="#0b1220" stroke="#34d399" stroke-width="2"/>
-      <text x="92" y="194" text-anchor="middle" class="mono" font-size="10" fill="#cbd5e1">EVAL</text>
-
-      <circle cx="288" cy="172" r="8" fill="#052e2b" stroke="#bef264" stroke-width="2.2" filter="url(#glow)"/>
-      <text x="278" y="194" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#bef264">SHA-256</text>
-
-      <!-- Moving glowing cargo packet ("TinyTrain") -->
-      <g filter="url(#glow)">
-        <rect x="-9" y="-5" width="18" height="10" rx="3" fill="#22d3ee" stroke="#ffffff" stroke-width="1">
-          <animateMotion dur="4.6s" repeatCount="indefinite" rotate="auto">
-            <mpath href="#trainTrack"/>
-          </animateMotion>
-        </rect>
+      <g class="orb">
+        <circle cx="608" cy="144" r="4.2" fill="#22d3ee" filter="url(#glow)"/>
+        <circle cx="692" cy="176" r="3.8" fill="#38bdf8"/>
+        <circle cx="735" cy="128" r="5" fill="#34d399" filter="url(#glow)"/>
+        <circle cx="808" cy="138" r="3.8" fill="#22d3ee"/>
+        <circle cx="868" cy="90" r="4.8" fill="#bef264" filter="url(#glow)"/>
       </g>
+
+      <circle r="3.5" fill="#ffffff" filter="url(#glow)">
+        <animateMotion dur="4.2s" repeatCount="indefinite">
+          <mpath href="#pulsePath"/>
+        </animateMotion>
+      </circle>
     </g>
   </g>
 
-  <rect x="6" y="6" width="888" height="288" rx="14" fill="none" stroke="url(#accent)" stroke-opacity="0.38" stroke-width="1.2"/>
+  <rect x="6" y="6" width="888" height="238" rx="14" fill="none" stroke="url(#accent)" stroke-opacity="0.38" stroke-width="1.2"/>
 </svg>

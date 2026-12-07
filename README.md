@@ -1,32 +1,39 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="Prashanth — dpr2106 Cyber Terminal Hero" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Prashanth — @dpr2106 Cyber Editorial Hero" width="100%" />
 
 <br />
 
-[![TinyTrain](https://img.shields.io/badge/Featured-TinyTrain-0891b2?style=for-the-badge&logo=python&logoColor=white&labelColor=0b1220)](https://github.com/dpr2106/TinyTrain)
-[![CodeChef 5 Star](https://img.shields.io/badge/CodeChef-5%E2%98%85-f59e0b?style=for-the-badge&logo=codechef&logoColor=white&labelColor=0b1220)](https://www.codechef.com/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-100%2B%20C%2FC%2B%2B-10b981?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0b1220)](https://github.com/dpr2106/LeetCode)
+[![TinyTrain](https://img.shields.io/badge/Featured-TinyTrain-0891b2?style=for-the-badge&logo=python&logoColor=white&labelColor=05080f)](https://github.com/dpr2106/TinyTrain)
+[![CodeChef 5 Star](https://img.shields.io/badge/CodeChef-5%E2%98%85-f59e0b?style=for-the-badge&logo=codechef&logoColor=white&labelColor=05080f)](https://www.codechef.com/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-100%2B%20C%2FC%2B%2B-10b981?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=05080f)](https://github.com/dpr2106/LeetCode)
+[![ai-reliability-lab](https://img.shields.io/badge/AI%20Eval-ai--reliability--lab-38bdf8?style=for-the-badge&logo=github&logoColor=white&labelColor=05080f)](https://github.com/dpr2106/ai-reliability-lab)
 
 <br />
 
-<img src="./assets/terminal-about.svg" alt="dpr2106 profile.json terminal" width="100%" />
+<img src="./assets/build-showcase.svg" alt="Featured Builds Bento Showcase" width="100%" />
 
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### `>_` Featured Builds
+### `>_` Featured Repositories
 
-| Project | Focus | Stack | Status |
+| Project | What It Does | Stack | Visibility |
 | :--- | :--- | :--- | :--- |
-| [**TinyTrain**](https://github.com/dpr2106/TinyTrain) | Offline, CPU-only classical ML desktop app with streaming Parquet cache, CV/tuning, SHA-256 bundles & drift checks | `Python` `Electron` `React` `TypeScript` `scikit-learn` `SQLite` | **Active** |
-| [**ai-reliability-lab**](https://github.com/dpr2106/ai-reliability-lab) | Engineering and evaluation platform for document-based AI systems | `Python` | **Public** |
-| **LabelProof** | Evidence-first Legal Metrology compliance inspector app with guided capture, OCR & deterministic rules | `Kotlin` `Android` `Jetpack Compose` `CameraX` | **Private Team Build** |
+| [**TinyTrain**](https://github.com/dpr2106/TinyTrain) | Offline CPU-only classical ML desktop app — streaming Parquet cache, CV/tuning, SHA-256 bundles, drift checks (`96` tests, strict `mypy`) | `Python` `Electron` `React` `TypeScript` `scikit-learn` `SQLite` | **Public** |
+| [**ai-reliability-lab**](https://github.com/dpr2106/ai-reliability-lab) | Engineering & evaluation platform for document-based AI systems | `Python` | **Public** |
+| **LabelProof** | Evidence-first Legal Metrology compliance inspector app — guided capture, OCR & deterministic rules | `Kotlin` `Android` `Jetpack Compose` `CameraX` | **Private Team** |
 | [**Mule-Account-Detector**](https://github.com/dpr2106/Mule-Account-Detector) | AI-powered financial fraud detection system tracking money laundering syndicates | `TypeScript` | **Public** |
 | [**CerberusPay**](https://github.com/dpr2106/CerberusPay) | Decentralized, multi-signature payment protocol | `JavaScript` | **Public** |
 | [**DevDex**](https://github.com/dpr2106/DevDex) | AI-powered GitHub developer intelligence platform | `TypeScript` | **Public** |
 | [**KrishiVoice**](https://github.com/dpr2106/KrishiVoice) | Voice-first rural farm equipment rental platform built around natural speech & TTS receipts | `JavaScript` `SQLite` `Voice UI` | **Public** |
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<div align="center">
+  <img src="./assets/terminal-about.svg" alt="dpr2106 profile.json terminal" width="100%" />
+</div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -42,10 +49,10 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### `>_` Coding Activity & DSA
+### `>_` Competitive Programming & Activity
 
 - **Competitive Programming & DSA:** **CodeChef 5★** · maintaining [**`dpr2106/LeetCode`**](https://github.com/dpr2106/LeetCode) with **100+ C / C++ solutions**.
-- **Live Contribution Grid:** Updated daily via GitHub Actions ([`snake.yml`](.github/workflows/snake.yml)).
+- **Live Contribution Grid:** Regenerated daily via GitHub Actions ([`snake.yml`](.github/workflows/snake.yml)).
 
 <div align="center">
   <picture>

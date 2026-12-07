@@ -1,41 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" role="img" aria-label="Prashanth — dpr2106 Cyber Terminal Hero">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="100%" role="img" aria-label="Prashanth — dpr2106 Cyber Editorial Hero">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#060911"/>
-      <stop offset="55%" stop-color="#0b1220"/>
-      <stop offset="100%" stop-color="#071a1c"/>
+      <stop offset="0%" stop-color="#05080f"/>
+      <stop offset="55%" stop-color="#0a111f"/>
+      <stop offset="100%" stop-color="#07181c"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#22d3ee"/>
       <stop offset="55%" stop-color="#38bdf8"/>
       <stop offset="100%" stop-color="#34d399"/>
     </linearGradient>
+    <linearGradient id="limeGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#bef264"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
     <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.55"/>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.65" stroke-opacity="0.5"/>
     </pattern>
-    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.4" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
     <clipPath id="frameClip">
-      <rect x="6" y="6" width="888" height="248" rx="14"/>
+      <rect x="6" y="6" width="888" height="288" rx="14"/>
     </clipPath>
-    <clipPath id="titleReveal">
-      <rect x="44" y="88" height="58" width="0">
-        <animate attributeName="width" from="0" to="540" dur="1.2s" begin="0.15s" fill="freeze"/>
-      </rect>
-    </clipPath>
-    <clipPath id="subReveal">
-      <rect x="44" y="148" height="32" width="0">
-        <animate attributeName="width" from="0" to="560" dur="1.1s" begin="0.7s" fill="freeze"/>
+    <clipPath id="headlineReveal">
+      <rect x="40" y="64" height="72" width="0">
+        <animate attributeName="width" from="0" to="520" dur="0.9s" begin="0.1s" fill="freeze"/>
       </rect>
     </clipPath>
   </defs>
@@ -43,100 +42,121 @@
   <style>
     .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     .sans { font-family: 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, sans-serif; }
-    @keyframes blink {
-      0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0; }
-    }
-    @keyframes pulse {
-      0%, 100% { opacity: 0.95; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(0.86); }
-    }
-    @keyframes dashFlow {
-      from { stroke-dashoffset: 360; }
-      to { stroke-dashoffset: 0; }
-    }
-    @keyframes floatNode {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-5px); }
-    }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.35; } }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes dashFlow { from { stroke-dashoffset: 340; } to { stroke-dashoffset: 0; } }
     .cursor { animation: blink 1.05s infinite; }
-    .dot-live { transform-origin: 718px 26px; animation: pulse 2.2s ease-in-out infinite; }
-    .wave-a { stroke-dasharray: 12 8; animation: dashFlow 9s linear infinite; }
-    .wave-b { stroke-dasharray: 220 40; animation: dashFlow 6.5s linear infinite; }
-    .orb { animation: floatNode 4.5s ease-in-out infinite; }
+    .dot-live { animation: pulse 2s ease-in-out infinite; }
+    .fade-a { opacity: 0; animation: fadeUp 0.55s ease-out 0.35s forwards; }
+    .fade-b { opacity: 0; animation: fadeUp 0.55s ease-out 0.6s forwards; }
+    .fade-c { opacity: 0; animation: fadeUp 0.55s ease-out 0.85s forwards; }
+    .rail-dash { stroke-dasharray: 8 6; animation: dashFlow 10s linear infinite; }
   </style>
 
-  <!-- Outer cyber card -->
   <g clip-path="url(#frameClip)">
-    <rect x="6" y="6" width="888" height="248" rx="14" fill="url(#bg)"/>
-    <rect x="6" y="6" width="888" height="248" rx="14" fill="url(#grid)"/>
+    <rect x="6" y="6" width="888" height="288" rx="14" fill="url(#bg)"/>
+    <rect x="6" y="6" width="888" height="288" rx="14" fill="url(#grid)"/>
 
-    <!-- Ambient horizon glow -->
-    <ellipse cx="730" cy="145" rx="220" ry="120" fill="#06b6d4" fill-opacity="0.09"/>
-    <ellipse cx="220" cy="240" rx="240" ry="70" fill="#10b981" fill-opacity="0.07"/>
+    <!-- Ambient glow orbs -->
+    <ellipse cx="725" cy="155" rx="230" ry="135" fill="#06b6d4" fill-opacity="0.09"/>
+    <ellipse cx="180" cy="280" rx="260" ry="85" fill="#10b981" fill-opacity="0.07"/>
 
-    <!-- Animated scan beam -->
-    <rect x="-260" y="6" width="240" height="248" fill="url(#sweepGrad)">
-      <animate attributeName="x" values="-260;960;-260" dur="8.5s" repeatCount="indefinite"/>
+    <!-- Subtle scan beam -->
+    <rect x="-260" y="6" width="240" height="288" fill="url(#sweepGrad)">
+      <animate attributeName="x" values="-260;960;-260" dur="9s" repeatCount="indefinite"/>
     </rect>
 
-    <!-- Terminal top bar -->
-    <rect x="6" y="6" width="888" height="40" fill="#0f172a" fill-opacity="0.88"/>
-    <line x1="6" y1="46" x2="894" y2="46" stroke="#1e293b" stroke-width="1"/>
-    <circle cx="30" cy="26" r="5.5" fill="#ef4444" fill-opacity="0.88"/>
-    <circle cx="48" cy="26" r="5.5" fill="#f59e0b" fill-opacity="0.88"/>
-    <circle cx="66" cy="26" r="5.5" fill="#10b981" fill-opacity="0.88"/>
-    <text x="90" y="30" class="mono" font-size="12" fill="#94a3b8">prashanth@dpr2106:~/workspace — zsh</text>
+    <!-- Top terminal window chrome -->
+    <rect x="6" y="6" width="888" height="38" fill="#0f172a" fill-opacity="0.9"/>
+    <line x1="6" y1="44" x2="894" y2="44" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="28" cy="25" r="5" fill="#ef4444" fill-opacity="0.9"/>
+    <circle cx="46" cy="25" r="5" fill="#f59e0b" fill-opacity="0.9"/>
+    <circle cx="64" cy="25" r="5" fill="#10b981" fill-opacity="0.9"/>
+    <text x="86" y="29" class="mono" font-size="11.5" fill="#94a3b8">prashanth@dpr2106:~/systems — zsh</text>
 
-    <!-- Status pill -->
-    <rect x="702" y="15" width="176" height="22" rx="11" fill="#052e2b" stroke="#10b981" stroke-opacity="0.45"/>
-    <circle cx="718" cy="26" r="3.8" fill="#34d399" class="dot-live"/>
-    <text x="730" y="30" class="mono" font-size="10.5" fill="#6ee7b7">OFFLINE-FIRST · DEV</text>
+    <!-- Spacious top-right status pill -->
+    <rect x="688" y="14" width="190" height="22" rx="11" fill="#052e2b" stroke="#34d399" stroke-opacity="0.5"/>
+    <circle cx="705" cy="25" r="3.5" fill="#34d399" class="dot-live"/>
+    <text x="717" y="29" class="mono" font-size="10.5" fill="#a7f3d0">CODECHEF 5★ · BUILDING</text>
 
-    <!-- Animated neural / route graph on right -->
-    <g opacity="0.92">
-      <path d="M 595 190 C 645 110, 705 225, 760 130 S 835 160, 868 95" fill="none" stroke="url(#accent)" stroke-width="2.2" filter="url(#glow)" class="wave-b"/>
-      <path d="M 580 125 C 650 165, 710 75, 775 155 S 835 90, 872 175" fill="none" stroke="#22d3ee" stroke-opacity="0.38" stroke-width="1.3" class="wave-a"/>
-
-      <g class="orb">
-        <circle cx="635" cy="146" r="4.5" fill="#22d3ee" filter="url(#glow)"/>
-        <circle cx="715" cy="182" r="4" fill="#38bdf8"/>
-        <circle cx="760" cy="130" r="5.2" fill="#34d399" filter="url(#glow)"/>
-        <circle cx="818" cy="142" r="4" fill="#22d3ee"/>
-        <circle cx="868" cy="95" r="5" fill="#34d399" filter="url(#glow)"/>
-      </g>
-
-      <!-- Traveling signal pulse -->
-      <circle r="3.5" fill="#ffffff" filter="url(#glow)">
-        <animateMotion dur="4.2s" repeatCount="indefinite" path="M 595 190 C 645 110, 705 225, 760 130 S 835 160, 868 95"/>
-      </circle>
-    </g>
-
-    <!-- Command prompt -->
-    <text x="44" y="80" class="mono" font-size="13" fill="#34d399">$</text>
-    <text x="60" y="80" class="mono" font-size="13" fill="#94a3b8">whoami --verbose</text>
-
-    <!-- Main animated title -->
-    <g clip-path="url(#titleReveal)">
-      <text x="44" y="132" class="sans" font-size="42" font-weight="700" fill="#f8fafc" letter-spacing="-0.8">
-        Prashanth <tspan fill="url(#accent)" font-weight="600" font-size="28">@dpr2106</tspan>
+    <!-- Left Editorial Hero -->
+    <g clip-path="url(#headlineReveal)">
+      <text x="40" y="122" class="sans" font-size="52" font-weight="800" fill="#f8fafc" letter-spacing="-1.6">
+        PRASHANTH
       </text>
     </g>
 
-    <!-- Animated subtitle -->
-    <g clip-path="url(#subReveal)">
-      <text x="44" y="172" class="mono" font-size="15.5" fill="#cbd5e1">
-        ML Systems <tspan fill="#22d3ee">·</tspan> Android (Kotlin) <tspan fill="#22d3ee">·</tspan> Full-Stack Builder
+    <g class="fade-a">
+      <rect x="358" y="88" width="106" height="28" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.55"/>
+      <text x="411" y="107" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" fill="#22d3ee">@dpr2106</text>
+    </g>
+
+    <g class="fade-a">
+      <text x="40" y="156" class="sans" font-size="18.5" font-weight="600" fill="#e2e8f0">
+        ML systems &amp; Android engineer. <tspan fill="url(#limeGlow)">Pipelines that prove their work.</tspan>
       </text>
     </g>
 
-    <!-- Bottom terminal status line with blinking cursor -->
-    <text x="44" y="218" class="mono" font-size="12.5" fill="#64748b">
-      <tspan fill="#22d3ee">❯</tspan> currently shipping <tspan fill="#e2e8f0">TinyTrain</tspan>, <tspan fill="#e2e8f0">ai-reliability-lab</tspan> &amp; <tspan fill="#e2e8f0">LabelProof</tspan>
+    <g class="fade-b">
+      <text x="40" y="186" class="mono" font-size="12" fill="#94a3b8">
+        Offline CPU ML · Kotlin / CameraX · Deterministic Rules · C/C++
+      </text>
+    </g>
+
+    <!-- Concrete proof strip -->
+    <g class="fade-c">
+      <rect x="40" y="208" width="84" height="24" rx="5" fill="#d9f99d" fill-opacity="0.14" stroke="#bef264" stroke-opacity="0.65"/>
+      <text x="82" y="224" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#bef264">VERIFIED</text>
+      <text x="136" y="224" class="mono" font-size="11.5" fill="#cbd5e1">
+        <tspan fill="#f8fafc" font-weight="700">TinyTrain</tspan>: 96 tests · strict mypy · SHA-256 bundles
+      </text>
+    </g>
+
+    <!-- Bottom prompt + tight cursor -->
+    <text x="40" y="268" class="mono" font-size="12" fill="#64748b">
+      <tspan fill="#22d3ee">❯</tspan> shipping <tspan fill="#e2e8f0">TinyTrain</tspan>, <tspan fill="#e2e8f0">ai-reliability-lab</tspan> &amp; <tspan fill="#e2e8f0">LabelProof</tspan>
     </text>
-    <rect x="526" y="206" width="8" height="15" rx="1.5" fill="#22d3ee" class="cursor"/>
+    <rect x="466" y="256" width="7.5" height="14" rx="1.5" fill="#22d3ee" class="cursor"/>
+
+    <!-- Right-side Animated TinyTrain Pipeline Track -->
+    <g transform="translate(544, 62)">
+      <rect x="0" y="0" width="328" height="208" rx="12" fill="#070d18" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
+      <text x="16" y="24" class="mono" font-size="10.5" fill="#64748b">TINYTRAIN · PIPELINE TELEMETRY</text>
+      <circle cx="308" cy="20" r="3.5" fill="#22d3ee" class="dot-live"/>
+
+      <!-- Outer track guide + animated rail -->
+      <path id="trainTrack" d="M 38 68 L 156 68 C 190 68, 190 120, 156 120 L 92 120 C 58 120, 58 172, 92 172 L 288 172"
+        fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 38 68 L 156 68 C 190 68, 190 120, 156 120 L 92 120 C 58 120, 58 172, 92 172 L 288 172"
+        fill="none" stroke="url(#accent)" stroke-width="1.8" stroke-linecap="round" class="rail-dash"/>
+
+      <!-- Station nodes -->
+      <circle cx="38" cy="68" r="7" fill="#0b1220" stroke="#22d3ee" stroke-width="2"/>
+      <text x="38" y="52" text-anchor="middle" class="mono" font-size="10" fill="#cbd5e1">CSV</text>
+
+      <circle cx="156" cy="68" r="7" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
+      <text x="156" y="52" text-anchor="middle" class="mono" font-size="10" fill="#cbd5e1">PARQUET</text>
+
+      <circle cx="156" cy="120" r="7" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
+      <text x="234" y="124" text-anchor="middle" class="mono" font-size="10" fill="#94a3b8">CV + TUNE</text>
+
+      <circle cx="92" cy="172" r="7" fill="#0b1220" stroke="#34d399" stroke-width="2"/>
+      <text x="92" y="194" text-anchor="middle" class="mono" font-size="10" fill="#cbd5e1">EVAL</text>
+
+      <circle cx="288" cy="172" r="8" fill="#052e2b" stroke="#bef264" stroke-width="2.2" filter="url(#glow)"/>
+      <text x="278" y="194" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#bef264">SHA-256</text>
+
+      <!-- Moving glowing cargo packet ("TinyTrain") -->
+      <g filter="url(#glow)">
+        <rect x="-9" y="-5" width="18" height="10" rx="3" fill="#22d3ee" stroke="#ffffff" stroke-width="1">
+          <animateMotion dur="4.6s" repeatCount="indefinite" rotate="auto">
+            <mpath href="#trainTrack"/>
+          </animateMotion>
+        </rect>
+      </g>
+    </g>
   </g>
 
-  <!-- Crisp border -->
-  <rect x="6" y="6" width="888" height="248" rx="14" fill="none" stroke="url(#accent)" stroke-opacity="0.38" stroke-width="1.2"/>
+  <rect x="6" y="6" width="888" height="288" rx="14" fill="none" stroke="url(#accent)" stroke-opacity="0.38" stroke-width="1.2"/>
 </svg>

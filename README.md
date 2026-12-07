@@ -5,9 +5,10 @@
 <br />
 
 [![TinyTrain](https://img.shields.io/badge/Featured-TinyTrain-0891b2?style=for-the-badge&logo=python&logoColor=white&labelColor=05080f)](https://github.com/dpr2106/TinyTrain)
-[![CodeChef 5 Star](https://img.shields.io/badge/CodeChef-5%E2%98%85-f59e0b?style=for-the-badge&logo=codechef&logoColor=white&labelColor=05080f)](https://www.codechef.com/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-100%2B%20C%2FC%2B%2B-10b981?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=05080f)](https://github.com/dpr2106/LeetCode)
+[![CodeChef 5 Star](https://img.shields.io/badge/CodeChef-5%E2%98%85-f59e0b?style=for-the-badge&logo=codechef&logoColor=white&labelColor=05080f)](https://www.codechef.com/users/dpr2106)
+[![LeetCode](https://img.shields.io/badge/LeetCode-100%2B%20C%2FC%2B%2B-10b981?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=05080f)](https://leetcode.com/u/dpr2106/)
 [![ai-reliability-lab](https://img.shields.io/badge/AI%20Eval-ai--reliability--lab-38bdf8?style=for-the-badge&logo=github&logoColor=white&labelColor=05080f)](https://github.com/dpr2106/ai-reliability-lab)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=05080f)](https://www.linkedin.com/in/prashanthraodugyala/)
 
 <br />
 
@@ -51,7 +52,7 @@
 
 ### `>_` Competitive Programming & Activity
 
-- **Competitive Programming & DSA:** **CodeChef 5★** · maintaining [**`dpr2106/LeetCode`**](https://github.com/dpr2106/LeetCode) with **100+ C / C++ solutions**.
+- **Competitive Programming & DSA:** [**CodeChef 5★ (Div 1)**](https://www.codechef.com/users/dpr2106) · [**LeetCode (`@dpr2106`)**](https://leetcode.com/u/dpr2106/) with **100+ C / C++ solutions** synced to [**`dpr2106/LeetCode`**](https://github.com/dpr2106/LeetCode).
 - **Live Contribution Grid:** Regenerated daily via GitHub Actions ([`snake.yml`](.github/workflows/snake.yml)).
 
 <div align="center">

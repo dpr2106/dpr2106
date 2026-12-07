@@ -5,8 +5,8 @@
 <br />
 
 [![TinyTrain](https://img.shields.io/badge/Featured-TinyTrain-0891b2?style=for-the-badge&logo=python&logoColor=white&labelColor=0b1220)](https://github.com/dpr2106/TinyTrain)
+[![CodeChef 5 Star](https://img.shields.io/badge/CodeChef-5%E2%98%85-f59e0b?style=for-the-badge&logo=codechef&logoColor=white&labelColor=0b1220)](https://www.codechef.com/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-100%2B%20C%2FC%2B%2B-10b981?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0b1220)](https://github.com/dpr2106/LeetCode)
-![Profile Views](https://komarev.com/ghpvc/?username=dpr2106&style=for-the-badge&color=0891b2&labelColor=0b1220&label=PROFILE+VIEWS)
 
 <br />
 
@@ -44,7 +44,7 @@
 
 ### `>_` Coding Activity & DSA
 
-- **DSA Practice:** Maintaining [**`dpr2106/LeetCode`**](https://github.com/dpr2106/LeetCode) with **100+ C / C++ solutions** and competing in algorithmic challenges.
+- **Competitive Programming & DSA:** **CodeChef 5★** · maintaining [**`dpr2106/LeetCode`**](https://github.com/dpr2106/LeetCode) with **100+ C / C++ solutions**.
 - **Live Contribution Grid:** Updated daily via GitHub Actions ([`snake.yml`](.github/workflows/snake.yml)).
 
 <div align="center">

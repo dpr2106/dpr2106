@@ -37,7 +37,7 @@
   <text x="48" y="118" class="mono line3" fill="#22d3ee">"focus"<tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">["Offline ML Systems", "Android / CameraX", "AI Eval &amp; Agents", "DSA (C/C++)"]</tspan><tspan fill="#64748b">,</tspan></text>
   <text x="48" y="142" class="mono line4" fill="#22d3ee">"stack"<tspan fill="#64748b">: </tspan><tspan fill="#fbbf24">["Python", "TypeScript", "Kotlin", "C++", "React", "Electron", "SQLite"]</tspan><tspan fill="#64748b">,</tspan></text>
   <text x="48" y="166" class="mono line5" fill="#22d3ee">"mindset"<tspan fill="#64748b">: </tspan><tspan fill="#6ee7b7">"Make the engine deterministic &amp; fault-tolerant; keep the UI effortless."</tspan><tspan fill="#64748b">,</tspan></text>
-  <text x="48" y="190" class="mono line6" fill="#22d3ee">"practice"<tspan fill="#64748b">: </tspan><tspan fill="#cbd5e1">"100+ C/C++ LeetCode solutions synced · competing in ICPC / Codeforces"</tspan></text>
+  <text x="48" y="190" class="mono line6" fill="#22d3ee">"practice"<tspan fill="#64748b">: </tspan><tspan fill="#cbd5e1">"CodeChef 5★ · 100+ C/C++ LeetCode solutions synced · ICPC / CP"</tspan></text>
   <text x="28" y="214" class="mono line7" fill="#64748b">}</text>
 
   <text x="64" y="215" class="mono line7" fill="#34d399">  ❯ <tspan fill="#94a3b8">ready</tspan></text>
